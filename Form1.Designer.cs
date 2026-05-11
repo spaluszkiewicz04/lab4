@@ -18,6 +18,10 @@
         private void InitializeComponent()
         {
             this.pictureBox1 = new System.Windows.Forms.PictureBox();
+            this.rb90 = new System.Windows.Forms.RadioButton();
+            this.rb180 = new System.Windows.Forms.RadioButton();
+            this.rb270 = new System.Windows.Forms.RadioButton();
+            this.btnRotate = new System.Windows.Forms.Button();
             this.btnLoad = new System.Windows.Forms.Button();
 
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
@@ -36,13 +40,60 @@
             this.pictureBox1.TabStop = false;
 
             // 
+            // rb90
+            // 
+            this.rb90.AutoSize = true;
+            this.rb90.Checked = true;
+            this.rb90.Location = new System.Drawing.Point(20, 20);
+            this.rb90.Name = "rb90";
+            this.rb90.Size = new System.Drawing.Size(43, 17);
+            this.rb90.TabIndex = 1;
+            this.rb90.TabStop = true;
+            this.rb90.Text = "90°";
+            this.rb90.UseVisualStyleBackColor = true;
+
+            // 
+            // rb180
+            // 
+            this.rb180.AutoSize = true;
+            this.rb180.Location = new System.Drawing.Point(20, 45);
+            this.rb180.Name = "rb180";
+            this.rb180.Size = new System.Drawing.Size(49, 17);
+            this.rb180.TabIndex = 2;
+            this.rb180.Text = "180°";
+            this.rb180.UseVisualStyleBackColor = true;
+
+            // 
+            // rb270
+            // 
+            this.rb270.AutoSize = true;
+            this.rb270.Location = new System.Drawing.Point(20, 70);
+            this.rb270.Name = "rb270";
+            this.rb270.Size = new System.Drawing.Size(49, 17);
+            this.rb270.TabIndex = 3;
+            this.rb270.Text = "270°";
+            this.rb270.UseVisualStyleBackColor = true;
+
+            // 
+            // btnRotate
+            // 
+            this.btnRotate.BackColor = System.Drawing.Color.LightCoral;
+            this.btnRotate.Location = new System.Drawing.Point(20, 100);
+            this.btnRotate.Name = "btnRotate";
+            this.btnRotate.Size = new System.Drawing.Size(130, 40);
+            this.btnRotate.TabIndex = 4;
+            this.btnRotate.Text = "Rotate";
+            this.btnRotate.UseVisualStyleBackColor = false;
+            this.btnRotate.Click += new System.EventHandler(this.btnRotate_Click);
+
+            // 
             // btnLoad
             // 
             this.btnLoad.BackColor = System.Drawing.Color.WhiteSmoke;
             this.btnLoad.Location = new System.Drawing.Point(20, 300);
             this.btnLoad.Name = "btnLoad";
             this.btnLoad.Size = new System.Drawing.Size(130, 40);
-            this.btnLoad.TabIndex = 1;
+            this.btnLoad.TabIndex = 5;
             this.btnLoad.Text = "Load";
             this.btnLoad.UseVisualStyleBackColor = false;
             this.btnLoad.Click += new System.EventHandler(this.btnLoad_Click);
@@ -54,17 +105,26 @@
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(784, 521);
             this.Controls.Add(this.btnLoad);
+            this.Controls.Add(this.btnRotate);
+            this.Controls.Add(this.rb270);
+            this.Controls.Add(this.rb180);
+            this.Controls.Add(this.rb90);
             this.Controls.Add(this.pictureBox1);
             this.Name = "Form1";
             this.Text = "Main Window";
 
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
             this.ResumeLayout(false);
+            this.PerformLayout();
         }
 
         #endregion
 
         private System.Windows.Forms.PictureBox pictureBox1;
+        private System.Windows.Forms.RadioButton rb90;
+        private System.Windows.Forms.RadioButton rb180;
+        private System.Windows.Forms.RadioButton rb270;
+        private System.Windows.Forms.Button btnRotate;
         private System.Windows.Forms.Button btnLoad;
     }
 }

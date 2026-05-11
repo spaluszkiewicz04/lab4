@@ -21,5 +21,25 @@ namespace lab4
                 }
             }
         }
+
+        private void btnRotate_Click(object sender, EventArgs e)
+        {
+            if (pictureBox1.Image == null) return;
+
+            if (rb90.Checked)
+            {
+                pictureBox1.Image.RotateFlip(RotateFlipType.Rotate90FlipNone);
+            }
+            else if (rb180.Checked)
+            {
+                pictureBox1.Image.RotateFlip(RotateFlipType.Rotate180FlipNone);
+            }
+            else if (rb270.Checked)
+            {
+                pictureBox1.Image.RotateFlip(RotateFlipType.Rotate270FlipNone);
+            }
+
+            pictureBox1.Refresh();
+        }
     }
 }
