@@ -22,6 +22,8 @@
             this.rb180 = new System.Windows.Forms.RadioButton();
             this.rb270 = new System.Windows.Forms.RadioButton();
             this.btnRotate = new System.Windows.Forms.Button();
+            this.btnInvertColors = new System.Windows.Forms.Button();
+            this.btnUpsideDown = new System.Windows.Forms.Button();
             this.btnLoad = new System.Windows.Forms.Button();
 
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
@@ -87,13 +89,37 @@
             this.btnRotate.Click += new System.EventHandler(this.btnRotate_Click);
 
             // 
+            // btnInvertColors
+            // 
+            this.btnInvertColors.BackColor = System.Drawing.Color.LightBlue;
+            this.btnInvertColors.Location = new System.Drawing.Point(20, 150);
+            this.btnInvertColors.Name = "btnInvertColors";
+            this.btnInvertColors.Size = new System.Drawing.Size(130, 40);
+            this.btnInvertColors.TabIndex = 5;
+            this.btnInvertColors.Text = "Invert Colors";
+            this.btnInvertColors.UseVisualStyleBackColor = false;
+            this.btnInvertColors.Click += new System.EventHandler(this.btnInvertColors_Click);
+
+            // 
+            // btnUpsideDown
+            // 
+            this.btnUpsideDown.BackColor = System.Drawing.Color.LightBlue;
+            this.btnUpsideDown.Location = new System.Drawing.Point(20, 200);
+            this.btnUpsideDown.Name = "btnUpsideDown";
+            this.btnUpsideDown.Size = new System.Drawing.Size(130, 40);
+            this.btnUpsideDown.TabIndex = 6;
+            this.btnUpsideDown.Text = "Upside Down";
+            this.btnUpsideDown.UseVisualStyleBackColor = false;
+            this.btnUpsideDown.Click += new System.EventHandler(this.btnUpsideDown_Click);
+
+            // 
             // btnLoad
             // 
             this.btnLoad.BackColor = System.Drawing.Color.WhiteSmoke;
             this.btnLoad.Location = new System.Drawing.Point(20, 300);
             this.btnLoad.Name = "btnLoad";
             this.btnLoad.Size = new System.Drawing.Size(130, 40);
-            this.btnLoad.TabIndex = 5;
+            this.btnLoad.TabIndex = 8;
             this.btnLoad.Text = "Load";
             this.btnLoad.UseVisualStyleBackColor = false;
             this.btnLoad.Click += new System.EventHandler(this.btnLoad_Click);
@@ -105,6 +131,8 @@
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(784, 521);
             this.Controls.Add(this.btnLoad);
+            this.Controls.Add(this.btnUpsideDown);
+            this.Controls.Add(this.btnInvertColors);
             this.Controls.Add(this.btnRotate);
             this.Controls.Add(this.rb270);
             this.Controls.Add(this.rb180);
@@ -125,6 +153,8 @@
         private System.Windows.Forms.RadioButton rb180;
         private System.Windows.Forms.RadioButton rb270;
         private System.Windows.Forms.Button btnRotate;
+        private System.Windows.Forms.Button btnInvertColors;
+        private System.Windows.Forms.Button btnUpsideDown;
         private System.Windows.Forms.Button btnLoad;
     }
 }
